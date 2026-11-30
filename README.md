@@ -1998,7 +1998,6 @@ App.init();
     LOGO_URL: "https://i.ibb.co/QF9XQCdw/purifika-favicon-64.png",
 
     ASESORES: [
-      { name: "Eduardo Cerda Díaz", whatsapp: "https://wa.me/528125759808" },
       { name: "Brandon Martínez", whatsapp: "https://wa.me/528131635641" },
       { name: "Karen Astorga", whatsapp: "https://wa.me/526442545089" }
     ],
